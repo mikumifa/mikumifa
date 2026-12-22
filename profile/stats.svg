@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Qizhuo Xie's GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 5748, Total Commits  (last year) : 857, Total PRs: 71, Total Issues: 28, Contributed to (last year): 4</desc>
+        <desc id="descId">Total Stars Earned: 5753, Total Commits  (last year) : 859, Total PRs: 71, Total Issues: 28, Contributed to (last year): 4</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 59.013295800315426;
+        stroke-dashoffset: 58.99115195899366;
       }
     }
   
@@ -162,7 +162,7 @@
         x="219.01"
         y="12.5"
         data-testid="stars"
-      >5.7k</text>
+      >5.8k</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
@@ -177,7 +177,7 @@
         x="219.01"
         y="12.5"
         data-testid="commits"
-      >857</text>
+      >859</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
